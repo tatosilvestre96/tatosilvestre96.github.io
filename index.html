@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agustin Silvestre · Data Analyst</title>
+<meta name="description" content="Agustin Silvestre: Senior Data Analyst in Buenos Aires. Credit risk, analytics, data engineering and BI.">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#5d5d63;--line:#e4e1da;--accent:#1f5f8b;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--fg:#ececec;--muted:#a3a3a8;--line:#2c2e32;--accent:#7cb8e4;--card:#1b1c1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 20px 72px}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.role{font-size:1.1rem;color:var(--muted);margin:0 0 18px}
+.links a{color:var(--accent);text-decoration:none;margin-right:18px;font-weight:500}
+.links a:hover{text-decoration:underline}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:48px 0 16px;border-bottom:1px solid var(--line);padding-bottom:8px}
+p{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card h3{font-size:1rem;margin:0 0 6px}
+.card p{font-size:.93rem;color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:.75rem;color:var(--accent);margin-top:10px}
+.job{display:grid;grid-template-columns:150px 1fr;gap:6px 20px;margin-bottom:18px}
+.job .when{color:var(--muted);font-size:.9rem}
+.job h3{font-size:1rem;margin:0}
+.job ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:.93rem}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.88rem}
+footer{margin-top:56px;color:var(--muted);font-size:.85rem}
+@media (max-width:600px){.job{grid-template-columns:1fr}h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Agustin Silvestre</h1>
+<p class="role">Senior Data Analyst · Credit Risk, Analytics &amp; Data Engineering · Buenos Aires, Argentina</p>
+<p class="links"><a href="https://www.linkedin.com/in/agustin-silvestre/">LinkedIn</a><a href="mailto:matiasagustin.silvestre@gmail.com">Email</a><a href="https://github.com/tatosilvestre96">GitHub</a></p>
+</header>
+
+<h2>About</h2>
+<p>Data Analyst with 8 years of experience across multinational corporations, fintech startups and freelance work. Economist (UBA) with specializations in Data Science and Data Engineering. I work on credit risk modeling, financial reporting automation, A/B testing, ETL and BI dashboards that drive decisions. I led a risk committee and presented monthly to senior management.</p>
+
+<h2>Selected work</h2>
+<div class="grid">
+<div class="card"><h3>Credit risk policy redesign</h3><p>Implemented a new risk policy at Wenance (Spain) that reduced expected credit loss (ECL) from 30.8% to 20%.</p><span class="tag">Credit risk · Policy · SQL</span></div>
+<div class="card"><h3>Acceptance policy optimization</h3><p>Optimized the credit acceptance policy at 4Finance, reducing risk costs by 15%.</p><span class="tag">Credit risk · Analytics</span></div>
+<div class="card"><h3>Predictive modeling area</h3><p>Built the predictive modeling area at Wenance (Argentina): documented existing models, analyzed admission score stability, recalibrated and deployed new models, including a KNN churn model and an RFM repurchase propensity model.</p><span class="tag">Python · Scikit-Learn · Scoring</span></div>
+<div class="card"><h3>MongoDB to Redshift migration</h3><p>Managed the data migration from MongoDB (NoSQL) to an Amazon Redshift data warehouse, and redesigned the risk schema in the DWH with data mapping and ETL.</p><span class="tag">Data engineering · AWS · ETL</span></div>
+<div class="card"><h3>Competitive intelligence with web scraping</h3><p>Built a project that tracked competitors' offers and product changes in real time using web scraping.</p><span class="tag">Python · Scrapy</span></div>
+<div class="card"><h3>Financial reporting automation</h3><p>Led the migration of financial reports from Excel to Power BI at Iubenda: validated source data, rebuilt reports in SQL and developed dashboards used in the monthly close.</p><span class="tag">SQL · Power BI · Automation</span></div>
+<div class="card"><h3>AI agents for job search (personal)</h3><p>A multi-agent system built with Claude that collects job postings from public APIs, filters and scores them against verified experience, tailors the CV without inventing anything, and keeps a tracker. Runs on a schedule with human approval for every application.</p><span class="tag">LLM agents · Python · Automation</span></div>
+</div>
+
+<h2>Experience</h2>
+<div class="job"><div class="when">Dec 2023 – Present</div><div><h3>Data Analyst · Iubenda</h3><ul><li>Led the financial reporting automation project, from Excel to Power BI.</li><li>Run the monthly financial close and validate results.</li><li>Coordinate system integrations into the company database with the development team.</li></ul></div></div>
+<div class="job"><div class="when">Aug 2022 – Dec 2023</div><div><h3>Freelance Data Analyst</h3><ul><li>KPI dashboards and fully automated SQL reports.</li><li>ETL processes and data quality diagnostics.</li><li>Credit scoring model development and recalibration.</li></ul></div></div>
+<div class="job"><div class="when">Apr 2021 – Jun 2022</div><div><h3>Credit Risk Specialist · Wenance (Spain)</h3><ul><li>Led the risk committee and the monthly presentation to senior management.</li><li>New risk policy: ECL from 30.8% to 20%.</li><li>A/B tests for risk projects and marketing campaigns.</li></ul></div></div>
+<div class="job"><div class="when">Mar 2020 – Apr 2021</div><div><h3>Credit Risk Analyst · Wenance (Argentina)</h3><ul><li>Built the predictive modeling area.</li><li>Redesigned the DWH risk schema; migrated manual reports to BI.</li></ul></div></div>
+<div class="job"><div class="when">Feb 2019 – Mar 2020</div><div><h3>Junior Credit Risk Analyst · 4Finance (Argentina)</h3><ul><li>Acceptance policy optimization: -15% risk costs.</li><li>Automated key risk reports; A/B testing support for Marketing and Collections.</li></ul></div></div>
+<div class="job"><div class="when">Jan 2018 – Feb 2019</div><div><h3>Transfer Pricing Analyst · Deloitte &amp; Co. (Argentina)</h3></div></div>
+
+<h2>Skills</h2>
+<div class="skills"><span>SQL</span><span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>R</span><span>ETL</span><span>Data Warehousing</span><span>AWS Redshift</span><span>AWS S3</span><span>Docker</span><span>MongoDB</span><span>Power BI</span><span>Tableau</span><span>Looker Studio</span><span>A/B Testing</span><span>Credit Scoring</span><span>Predictive Modeling</span><span>Google Analytics</span><span>KNIME</span></div>
+
+<h2>Education</h2>
+<p>Bachelor's Degree in Economics, Universidad de Buenos Aires (2019)<br>Data Engineering Program, CoderHouse (2023)<br>Data Science Program, Digital House (2021)<br>First Certificate in English, Cambridge (2013)</p>
+
+<footer>English (full professional) · Spanish (native)</footer>
+</main>
+</body>
+</html>
